@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Prediction Result</title>
+    <style>
+        body { font-family: Arial, sans-serif; text-align: center; margin-top: 50px; }
+        img { max-width: 200px; margin-top: 20px; }
+        a { display: inline-block; margin-top: 30px; text-decoration: none; color: blue; }
+    </style>
+</head>
+<body>
+    <h1>Prediction Result</h1>
+    <p><strong>Predicted Letter/Number:</strong> {{ prediction }}</p>
+    <img src="{{ url_for('static', filename='uploads/' + filename) }}" alt="Uploaded Image">
+    <br>
+    <a href="{{ url_for('index') }}">Upload Another Image</a>
+</body>
+</html>
